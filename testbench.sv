@@ -85,17 +85,18 @@ module tb_uart_loopback;
             $display("TRANSMITTED: %h", tx_data);
             $display("RECEIVED:    %h", rx_data);
 
-            if (rx_data === tx_data &&
-                rx_frame_error === 0) begin
+            assert (rx_data === tx_data &&
+                    rx_frame_error === 1'b0)
+            begin
 
-                $display("RESULT: PASS");
+                   $display("ASSERTION PASS: Data received correctly");
 
             end
 
             else begin
 
-                $display("RESULT: FAIL");
-                errors = errors + 1;
+                   $error("ASSERTION FAILED: Data mismatch or frame error");
+                   errors = errors + 1;
 
             end
 
