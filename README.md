@@ -80,13 +80,13 @@ Four test patterns were used to verify data transmission and reception.
 | 3 | 0xAA | 0xAA | PASS |
 | 4 | 0xFF | 0xFF | PASS |
 
-**Simulation Summary:**
-- Total test cases: 4
-- Successful test cases: 4
-- Failed test cases: 0
-- Total errors: 0
 
-## 6. Tools and Technologies
+## 6. Simulation Waveform
+
+The following waveform was captured using EDA Playground and EPWave during UART loopback simulation.
+
+![UART Simulation Waveform](docs/images/uart_waveform.png)
+## 7. Tools and Technologies
 
 - Hardware Description Language: Verilog HDL
 - Simulation Platform: EDA Playground
@@ -94,7 +94,7 @@ Four test patterns were used to verify data transmission and reception.
 - Design Methodology: RTL Design
 - Verification Methodology: Testbench-based functional verification
 
-## 7. Key Learning Outcomes
+## 8. Key Learning Outcomes
 
 - Understanding RTL design using Verilog.
 - Implementing FSM-based digital circuits.
@@ -102,7 +102,7 @@ Four test patterns were used to verify data transmission and reception.
 - Developing simulation testbenches.
 - Debugging and verifying digital hardware designs.
 
-## 8. Future Improvements
+## 9. Future Improvements
 
 - Implement configurable baud rates.
 - Add parity-bit support.
@@ -110,7 +110,7 @@ Four test patterns were used to verify data transmission and reception.
 - Perform additional corner-case verification.
 - Explore SystemVerilog-based verification.
 
-## 9. Simulation
+## 10. Simulation
 
 EDA Playground project:
 
