@@ -37,7 +37,9 @@ The system consists of three main components:
 - Provides input test patterns.
 - Connects transmitter output to receiver input.
 - Compares transmitted and received data.
+The following block diagram illustrates the UART transmitter and receiver loopback verification architecture.
 
+![UART Architecture](docs/images/uart_architecture.png)
 ## 4. Communication Flow
 
 ```text
